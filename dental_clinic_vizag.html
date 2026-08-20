@@ -662,7 +662,7 @@
 </select>
 </div>
 <div>
-<input id="preferredDate" name="preferred_date" class="w-full px-4 py-3 rounded-lg border border-gray-300 shadow-sm focus:border-brand-teal focus:ring focus:ring-brand-teal focus:ring-opacity-50 text-sm text-gray-600" placeholder="Preferred Date" type="date" required/>
+<input id="preferredDate" name="preferred_date" class="w-full px-4 py-3 rounded-lg border border-gray-300 shadow-sm focus:border-brand-teal focus:ring focus:ring-brand-teal focus:ring-opacity-50 text-sm text-gray-600" placeholder="Preferred Date" type="text" onfocus="(this.type='date')" onblur="if(!this.value) this.type='text'" required/>
 </div>
 <div>
 <textarea class="w-full px-4 py-3 rounded-lg border border-gray-300 shadow-sm focus:border-brand-teal focus:ring focus:ring-brand-teal focus:ring-opacity-50 text-sm" name="message" placeholder="Message (Optional)" rows="3"></textarea>
