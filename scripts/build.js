@@ -558,6 +558,105 @@ function buildSupportPages() {
 
   const pagesToGenerate = [
     {
+      dir: 'privacy-policy',
+      title: "Privacy Policy | Manohar Dental Clinic Visakhapatnam",
+      desc: "Privacy Policy for Manohar Dental Clinic. Learn how we collect, use, and protect your personal and medical information.",
+      h1: "Privacy Policy",
+      breadcrumb: "Privacy Policy",
+      body: `
+        <section class="section-padding reveal">
+          <div class="container" style="max-width: 900px; line-height: 1.8; color: var(--text-dark, #334155);">
+            <div style="margin-bottom: 32px;">
+              <p style="font-size: 0.95rem; color: #64748b;"><strong>Effective Date:</strong> August 20, 2026</p>
+              <p style="margin-top: 16px;">At <strong>Manohar Dental Clinic</strong>, we are committed to respecting your privacy and safeguarding your personal, medical, and contact details. This Privacy Policy explains how we collect, use, store, and protect your information when you visit our website or interact with our healthcare services in Visakhapatnam.</p>
+            </div>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">1. Information We Collect</h3>
+            <p>We may collect personal information when you voluntary submit forms on our website, request an appointment, or contact us via phone/WhatsApp. This includes:</p>
+            <ul style="margin-left: 20px; margin-bottom: 16px;">
+              <li><strong>Contact Information:</strong> Full name, phone number, email address, and preferred clinic consultation time.</li>
+              <li><strong>Medical & Dental Notes:</strong> Chief complaint, dental history, and details submitted voluntarily in appointment notes.</li>
+              <li><strong>Technical Data:</strong> IP address, browser type, device information, and site browsing activity collected automatically via analytics tags for performance optimization.</li>
+            </ul>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">2. How We Use Your Information</h3>
+            <p>Your information is used strictly for legitimate healthcare and clinic communication purposes, including:</p>
+            <ul style="margin-left: 20px; margin-bottom: 16px;">
+              <li>Scheduling, confirming, or rescheduling dental appointments.</li>
+              <li>Responding to patient inquiries, WhatsApp consultations, or emergency phone calls.</li>
+              <li>Sending appointment reminders and clinical post-care recommendations.</li>
+              <li>Improving site navigation, performance, and healthcare services.</li>
+            </ul>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">3. Information Sharing & Confidentiality</h3>
+            <p>We strictly maintain patient confidentiality. We do <strong>NOT</strong> sell, rent, trade, or share your personal details with third-party marketers. We may share data only with authorized medical staff or service providers (e.g. diagnostic labs or SMS gateway providers) bound by strict confidentiality agreements solely for delivering your dental treatment.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">4. Data Security</h3>
+            <p>We employ administrative, technical, and physical security measures to shield your personal data against unauthorized access, loss, or alteration. All web communications are transmitted over secure HTTPS encryption.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">5. Cookies & Tracking Technologies</h3>
+            <p>Our website uses cookies and analytics tags (e.g., Google Analytics and Google Tag Manager) to evaluate page traffic and enhance user experience. You can disable cookies in your browser settings at any time without restricting access to primary content.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">6. Patient Rights</h3>
+            <p>You have the right to request access to the personal data we hold about you, request corrections, or request deletion of your non-medical contact details from our communication logs by contacting us directly.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">7. Contact Us</h3>
+            <p>If you have questions regarding this Privacy Policy or your personal information, please contact:</p>
+            <p style="background: #F8FAFC; padding: 20px; border-radius: 12px; border-left: 4px solid #1BA8E8; margin-top: 16px;">
+              <strong>Manohar Dental Clinic</strong><br>
+              Near Gurudwara Junction, Santhipuram, Dwaraka Nagar, Visakhapatnam – 530016<br>
+              Phone: 0891 2500356 | +91 9703294358<br>
+              Email: <a href="mailto:manohardentalservices@gmail.com" style="color: #1BA8E8;">manohardentalservices@gmail.com</a>
+            </p>
+          </div>
+        </section>
+      `
+    },
+    {
+      dir: 'terms-of-service',
+      title: "Terms & Conditions | Manohar Dental Clinic Visakhapatnam",
+      desc: "Terms and Conditions for using the website and healthcare services of Manohar Dental Clinic Visakhapatnam.",
+      h1: "Terms & Conditions",
+      breadcrumb: "Terms & Conditions",
+      body: `
+        <section class="section-padding reveal">
+          <div class="container" style="max-width: 900px; line-height: 1.8; color: var(--text-dark, #334155);">
+            <div style="margin-bottom: 32px;">
+              <p style="font-size: 0.95rem; color: #64748b;"><strong>Effective Date:</strong> August 20, 2026</p>
+              <p style="margin-top: 16px;">Welcome to <strong>Manohar Dental Clinic</strong>. By accessing our website or booking an appointment for dental care at our Visakhapatnam facility, you agree to comply with and be bound by the following Terms and Conditions.</p>
+            </div>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">1. Medical Information Disclaimer</h3>
+            <p>The information provided on this website, including blog articles, treatment overviews, and FAQ answers, is intended for general educational and informational purposes only. It does <strong>NOT</strong> constitute formal medical advice, diagnosis, or treatment plans. Always consult our qualified MDS dental specialists for individualized oral health evaluations.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">2. Appointments & Scheduling</h3>
+            <p>Submitting an appointment request form or contacting us via phone/WhatsApp does not guarantee an immediate confirmed slot until confirmed by our clinic reception team. We request patients to arrive 10 minutes prior to scheduled appointments. Please notify us at least 24 hours in advance if you need to reschedule or cancel.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">3. Treatment & Clinical Procedures</h3>
+            <p>Clinical treatment plans, procedure outcomes, and healing durations presented on this site (including before-and-after results) vary based on individual biological responses, bone density, oral hygiene, and adherence to post-operative instructions. Specific clinical guarantees are discussed and provided in-person during formal clinical consultations.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">4. Intellectual Property</h3>
+            <p>All contents on this website—including logos, design elements, texts, custom icons, image transformations, and layout codes—are the property of Manohar Dental Clinic and protected by intellectual property laws. Unauthorized duplication or redistribution is strictly prohibited.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">5. Limitation of Liability</h3>
+            <p>Manohar Dental Clinic shall not be held liable for any indirect, incidental, or consequential damages resulting from the use or inability to use this website, or reliance on information presented herein.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">6. Governing Law</h3>
+            <p>These Terms & Conditions are governed by and construed in accordance with the laws of India. Any disputes arising in connection with our website or services shall be subject to the exclusive jurisdiction of the courts in Visakhapatnam, Andhra Pradesh.</p>
+
+            <h3 style="color: #0B1F4D; font-size: 1.4rem; margin-top: 32px; margin-bottom: 12px;">7. Contact Information</h3>
+            <p>For questions or concerns regarding our Terms & Conditions, please contact us:</p>
+            <p style="background: #F8FAFC; padding: 20px; border-radius: 12px; border-left: 4px solid #1BA8E8; margin-top: 16px;">
+              <strong>Manohar Dental Clinic</strong><br>
+              Near Gurudwara Junction, Santhipuram, Dwaraka Nagar, Visakhapatnam – 530016<br>
+              Phone: 0891 2500356 | +91 9703294358<br>
+              Email: <a href="mailto:manohardentalservices@gmail.com" style="color: #1BA8E8;">manohardentalservices@gmail.com</a>
+            </p>
+          </div>
+        </section>
+      `
+    },
+    {
       dir: 'faqs',
       title: "Frequently Asked Questions | Manohar Dental Clinic",
       desc: "Find answers to questions about implants cost, root canal pain, clear aligners duration, and emergency appointments at Manohar Dental Clinic Visakhapatnam.",
