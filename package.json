@@ -1,0 +1,10 @@
+{
+  "name": "manohar-dental-tracking",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mongodb": "^6.21.0"
+  }
+}

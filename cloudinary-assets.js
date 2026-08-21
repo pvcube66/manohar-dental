@@ -83,6 +83,8 @@ var CLOUDINARY = {
     "smile_makeover_before.png": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/smile_makeover_before.jpg",
     "testimonials/hppy-cust.webp": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/testimonials/hppy-cust.webp",
     "testimonials/hppy-cust2.webp": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/testimonials/hppy-cust2.webp",
+    "249A2594.JPG.jpeg": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/249A2594.jpg",
+    "249A2605.JPG.jpeg": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/249A2605.jpg",
     },
     videos: {
     "Technology That Supports Better Dentistry": "https://res.cloudinary.com/dhvljfjkd/video/upload/manohar/videos/Technology_That_Supports_Better_Dentistry.mp4",
