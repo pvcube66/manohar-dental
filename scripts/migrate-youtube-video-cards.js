@@ -29,23 +29,23 @@ const dedicatedTreatmentPosters = {
 };
 
 const treatmentIndexPosters = {
-  'Play Dental Implants video': '../assets/images/dentalImplants.png',
-  'Play Denture Treatment video': '../assets/images/Denture.png',
-  'Play Teeth Whitening Treatment video': '../assets/images/Teeth Whitening.png',
-  'Play Smile Makeover Treatment video': '../assets/images/SmileMakeOver.png',
-  'Play Crowns and Bridges video': '../assets/images/Crowns & Bridges.png',
-  'Play Dental Fillings video': '../assets/images/Dental Fillings.png',
-  'Play Preventive Dentistry video': '../assets/images/gallery/dentist-3.jpg',
-  'Play Root Canal Treatment video': '../assets/images/Root Canal Treatment.png',
-  'Play Braces Treatment video': '../assets/images/Braces Treatment.png',
-  'Play Clear Aligners Treatment video': '../assets/images/Clear Aligners.png',
-  'Play Wisdom Tooth Removal video': '../assets/images/Wisdom Tooth Removal.png',
-  'Play Gum Treatment video': '../assets/images/GumTreatement.png'
+  'Play Dental Implants video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/dentalImplants.webp',
+  'Play Denture Treatment video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Denture.webp',
+  'Play Teeth Whitening Treatment video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Teeth%20Whitening.webp',
+  'Play Smile Makeover Treatment video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/SmileMakeOver.png',
+  'Play Crowns and Bridges video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Crowns___Bridges.webp',
+  'Play Dental Fillings video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Dental%20Fillings.webp',
+  'Play Preventive Dentistry video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/gallery/dentist-3.jpg',
+  'Play Root Canal Treatment video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Root_Canal_Treatment.webp',
+  'Play Braces Treatment video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Braces%20Treatment.webp',
+  'Play Clear Aligners Treatment video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Clear_Aligners.webp',
+  'Play Wisdom Tooth Removal video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Wisdom%20Tooth%20Removal.webp',
+  'Play Gum Treatment video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/GumTreatement.webp'
 };
 
 const homeTreatmentPosters = {
   ...treatmentIndexPosters,
-  'Play Preventive Dentistry video': '../assets/images/preventive dentistry.png'
+  'Play Preventive Dentistry video': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/preventive%20dentistry.webp'
 };
 
 function updateFile(filePath, transform) {

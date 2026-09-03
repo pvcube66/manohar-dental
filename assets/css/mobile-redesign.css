@@ -327,7 +327,7 @@
     min-height: auto !important;
     background-image:
       linear-gradient(180deg, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.92) 60%, rgba(255,255,255,0.78) 100%),
-      url('../images/mobileheroBG.png') !important;
+      url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') !important;
     background-size: cover !important;
     background-position: center top !important;
   }

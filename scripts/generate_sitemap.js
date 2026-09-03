@@ -95,7 +95,7 @@ function generateSitemap() {
     theme_color: "#0F172A",
     icons: [
       {
-        src: "/assets/images/branding/favicon-192x192.png",
+        src: "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/favicon-192x192.png",
         sizes: "192x192",
         type: "image/png"
       }

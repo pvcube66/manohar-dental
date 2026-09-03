@@ -24,19 +24,19 @@ const commonWhy = [
 ];
 
 const treatmentVideoThumbnails = {
-  'dental-implants': '/assets/images/Dental Implants_thumbnail.png',
-  dentures: '/assets/images/Denture Treatment_thumbnail.png',
-  'teeth-whitening': '/assets/images/Teeth Whitening_thumbnail.png',
-  'smile-makeover': '/assets/images/SmileMakeover_thumbnail.png',
-  'crowns-bridges': '/assets/images/Crowns & Bridges_thumbnail.png',
-  'dental-fillings': '/assets/images/Dental Fillings_thumbnail.png',
-  'preventive-dentistry': '/assets/images/Preventive Dentistry_thumbnail.png',
-  'root-canal-treatment': '/assets/images/Root Canal Treatment_thumbnail.png',
-  'braces-treatment': '/assets/images/Braces Treatment_thumbnail.png',
-  'clear-aligners': '/assets/images/Clear Aligners_thumbnail.png',
-  'wisdom-tooth-removal': '/assets/images/WisdomToothRemoval_thumbnail.png',
-  'gum-treatment': '/assets/images/GumTreatment_thumbnail.png',
-  'pediatric-dentistry': '/assets/images/Pediatric Dentistry_thubnail.png'
+  'dental-implants': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Dental_Implants_thumbnail.webp',
+  dentures: 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Denture_Treatment_thumbnail.webp',
+  'teeth-whitening': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Teeth_Whitening_thumbnail.webp',
+  'smile-makeover': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/SmileMakeover_thumbnail.webp',
+  'crowns-bridges': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Crowns___Bridges_thumbnail.webp',
+  'dental-fillings': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Dental_Fillings_thumbnail.webp',
+  'preventive-dentistry': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Preventive_Dentistry_thumbnail.webp',
+  'root-canal-treatment': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Root_Canal_Treatment_thumbnail.webp',
+  'braces-treatment': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Braces_Treatment_thumbnail.webp',
+  'clear-aligners': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Clear_Aligners_thumbnail.webp',
+  'wisdom-tooth-removal': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/WisdomToothRemoval_thumbnail.webp',
+  'gum-treatment': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/GumTreatment_thumbnail.webp',
+  'pediatric-dentistry': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Pediatric_Dentistry_thubnail.webp'
 };
 
 const treatmentPages = [
@@ -46,9 +46,9 @@ const treatmentPages = [
     "title": "Dental Implants",
     "metaTitle": "Dental Implants in Visakhapatnam | Manohar Dental Clinic",
     "metaDescription": "Premium dental implant treatment in Visakhapatnam with digital planning, fixed teeth options, recovery guidance, and MDS specialist care.",
-    "image": "/assets/images/dentalImplants.png",
-    "before": "/assets/images/results/DentalImplants_before.png",
-    "after": "/assets/images/results/DentalImplants_after.png.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/dentalImplants.webp",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/DentalImplants_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/DentalImplants_after.png.webp",
     "headline": "Replace missing teeth with fixed, natural-looking teeth that feel stable when you chew.",
     "intro": "Dental implants are titanium tooth roots placed inside the jawbone to support a crown, bridge, or full-arch fixed teeth. They are planned around bone volume, gum health, bite forces, and smile position so the replacement tooth does more than fill a gap.",
     "trust": [
@@ -220,8 +220,8 @@ const treatmentPages = [
     "metaTitle": "Denture Treatment in Visakhapatnam | Comfortable Dentures",
     "metaDescription": "Custom complete, partial, flexible, and implant-supported dentures in Visakhapatnam with bite planning and adjustment support.",
     "image": "/assets/images/treatments/general-dentistry.jpg",
-    "before": "/assets/images/results/dentures_before.png",
-    "after": "/assets/images/results/Dentures_after.png",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/dentures_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Dentures_after.webp",
     "headline": "Restore your smile, speech, and facial support with dentures designed for comfort.",
     "intro": "Dentures are custom-made removable teeth that replace multiple missing teeth or a full arch. Modern dentures are designed around jaw shape, lip support, bite height, and speech comfort so they look natural and feel easier to adapt to.",
     "trust": [
@@ -392,9 +392,9 @@ const treatmentPages = [
     "title": "Teeth Whitening Treatment",
     "metaTitle": "Teeth Whitening in Visakhapatnam | Professional Smile Brightening",
     "metaDescription": "Professional teeth whitening in Visakhapatnam for stains, yellow teeth, shade correction, and safer cosmetic brightening.",
-    "image": "/assets/images/SmileMakeOver.png",
-    "before": "/assets/images/results/Teeth Whitening_before.png",
-    "after": "/assets/images/results/Teeth Whitening_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/SmileMakeOver.png",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Teeth_Whitening_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Teeth_Whitening_after.webp",
     "headline": "Lift stains safely and brighten your smile without damaging enamel.",
     "intro": "Professional whitening uses controlled dental-grade gels to lighten stains within enamel and dentin. Before whitening, the dentist checks cavities, sensitivity, gum health, and existing caps or fillings so the result is safe and realistic.",
     "trust": [
@@ -565,9 +565,9 @@ const treatmentPages = [
     "title": "Smile Makeover Treatment",
     "metaTitle": "Smile Makeover in Visakhapatnam | Cosmetic Dental Design",
     "metaDescription": "Smile makeover treatment in Visakhapatnam with veneers, whitening, bonding, gum contouring, implants, and digital smile planning.",
-    "image": "/assets/images/SmileMakeOver.png",
-    "before": "/assets/images/results/Smile Makeover_before.png",
-    "after": "/assets/images/results/Smile Makeover_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/SmileMakeOver.png",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Smile_Makeover_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Smile_Makeover_after.webp",
     "headline": "Design a confident smile that matches your face, lips, and personality.",
     "intro": "A smile makeover combines cosmetic and restorative treatments to improve tooth color, shape, alignment, gum display, and smile harmony. It may include whitening, bonding, veneers, crowns, implants, gum contouring, or aligners based on the patient.",
     "trust": [
@@ -738,9 +738,9 @@ const treatmentPages = [
     "title": "Crowns & Bridges",
     "metaTitle": "Crowns and Bridges in Visakhapatnam | Fixed Teeth Restoration",
     "metaDescription": "Natural-looking dental crowns and bridges in Visakhapatnam for damaged teeth, root canal teeth, missing teeth, and bite restoration.",
-    "image": "/assets/images/clinic/chair.jpg",
-    "before": "/assets/images/results/Root Canal_before.png",
-    "after": "/assets/images/results/Root Canal_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Root_Canal_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Root_Canal_after.webp",
     "headline": "Protect weak teeth and replace missing teeth with fixed, lifelike restorations.",
     "intro": "Crowns cover and protect damaged teeth, while bridges replace missing teeth by anchoring to nearby support teeth or implants. Good crown and bridge work depends on tooth preparation, material choice, bite accuracy, and margin fit.",
     "trust": [
@@ -912,8 +912,8 @@ const treatmentPages = [
     "metaTitle": "Dental Fillings in Visakhapatnam | Tooth-Colored Cavity Repair",
     "metaDescription": "Tooth-colored dental fillings in Visakhapatnam for cavities, chips, worn teeth, sensitivity, and conservative tooth repair.",
     "image": "/assets/images/treatments/general-dentistry.jpg",
-    "before": "/assets/images/results/Dental Fillings_before.png",
-    "after": "/assets/images/results/Dental Fillings_after.png",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Dental_Fillings_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Dental_Fillings_after.webp",
     "headline": "Repair cavities early with tooth-colored fillings that protect natural tooth structure.",
     "intro": "Dental fillings remove decayed or weakened tooth material and seal the tooth with restorative material. Modern tooth-colored fillings bond to enamel and dentin, restore shape, and help prevent bacteria from re-entering the cavity.",
     "trust": [
@@ -1084,9 +1084,9 @@ const treatmentPages = [
     "title": "Preventive Dentistry",
     "metaTitle": "Preventive Dentistry in Visakhapatnam | Dental Checkups and Cleaning",
     "metaDescription": "Preventive dentistry in Visakhapatnam with checkups, scaling, polishing, fluoride support, sealants, gum screening, and hygiene coaching.",
-    "image": "/assets/images/gallery/dentist-3.jpg",
-    "before": "/assets/images/results/Preventive Dentistry_before.png",
-    "after": "/assets/images/results/Preventive Dentistry_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/gallery/dentist-3.jpg",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Preventive_Dentistry_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Preventive_Dentistry_after.webp",
     "headline": "Prevent pain, infection, and expensive treatment with proactive dental care.",
     "intro": "Preventive dentistry focuses on finding risk early and keeping teeth healthy through checkups, scaling, polishing, fluoride guidance, sealants, gum screening, and home-care coaching. It is the easiest way to avoid emergency dental visits.",
     "trust": [
@@ -1257,9 +1257,9 @@ const treatmentPages = [
     "title": "Root Canal Treatment",
     "metaTitle": "Root Canal Treatment in Visakhapatnam | Pain-Free RCT",
     "metaDescription": "Pain-free root canal treatment in Visakhapatnam with digital X-rays, rotary endodontics, infection control, crown planning, and aftercare.",
-    "image": "/assets/images/Root Canal Treatment.png",
-    "before": "/assets/images/results/Root Canal_before.png",
-    "after": "/assets/images/results/Root Canal_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Root_Canal_Treatment.webp",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Root_Canal_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Root_Canal_after.webp",
     "headline": "Save an infected tooth and stop dental pain with precision root canal care.",
     "intro": "Root canal treatment removes infected or inflamed pulp from inside the tooth, disinfects the canals, and seals them. The goal is to save the natural tooth instead of extracting it, especially when decay or cracks have reached the nerve.",
     "trust": [
@@ -1431,9 +1431,9 @@ const treatmentPages = [
     "title": "Braces Treatment",
     "metaTitle": "Braces Treatment in Visakhapatnam | Metal and Ceramic Braces",
     "metaDescription": "Braces treatment in Visakhapatnam for crowding, gaps, protrusion, bite correction, teen orthodontics, and adult smile alignment.",
-    "image": "/assets/images/Braces Treatment.png",
-    "before": "/assets/images/results/Braces Treatment_before.png",
-    "after": "/assets/images/results/Braces Treatment_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Braces%20Treatment.webp",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Braces_Treatment_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Braces_Treatment_after.webp",
     "headline": "Straighten teeth and correct bite problems with specialist orthodontic braces.",
     "intro": "Braces use brackets and wires to move teeth gradually into healthier positions. They can correct crowding, gaps, rotated teeth, protrusion, deep bite, open bite, and crossbite while improving both smile appearance and chewing function.",
     "trust": [
@@ -1604,9 +1604,9 @@ const treatmentPages = [
     "title": "Clear Aligners Treatment",
     "metaTitle": "Clear Aligners in Visakhapatnam | Invisible Teeth Alignment",
     "metaDescription": "Clear aligners in Visakhapatnam for crowding, gaps, mild bite correction, digital planning, removable trays, and discreet orthodontic care.",
-    "image": "/assets/images/Clear Aligners.png",
-    "before": "/assets/images/results/Clear Aligners_before.png",
-    "after": "/assets/images/results/Clear Aligners_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Clear_Aligners.webp",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Clear_Aligners_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Clear_Aligners_after.webp",
     "headline": "Straighten your smile discreetly with removable, transparent aligner trays.",
     "intro": "Clear aligners are custom transparent trays that move teeth in planned stages. They are removable for eating and brushing, making them a popular option for adults and teens who want orthodontic improvement with a low-visibility appliance.",
     "trust": [
@@ -1777,9 +1777,9 @@ const treatmentPages = [
     "title": "Wisdom Tooth Removal",
     "metaTitle": "Wisdom Tooth Removal in Visakhapatnam | Safe Third Molar Surgery",
     "metaDescription": "Wisdom tooth removal in Visakhapatnam for impacted teeth, jaw pain, swelling, food lodgement, infection, and surgical extraction care.",
-    "image": "/assets/images/Wisdom Tooth Removal.png",
-    "before": "/assets/images/results/Wisdom Tooth_before.png",
-    "after": "/assets/images/results/Wisdom Tooth_after.png",
+    "image": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Wisdom%20Tooth%20Removal.webp",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Wisdom%20Tooth_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Wisdom%20Tooth_after.webp",
     "headline": "Remove painful or impacted wisdom teeth with safe surgical planning and clear recovery guidance.",
     "intro": "Wisdom teeth are third molars that often lack enough space to erupt correctly. When impacted, tilted, infected, or decayed, they can cause pain, swelling, gum infections, food lodgement, and damage to the tooth in front.",
     "trust": [
@@ -1951,8 +1951,8 @@ const treatmentPages = [
     "metaTitle": "Gum Treatment in Visakhapatnam | Bleeding Gums and Periodontal Care",
     "metaDescription": "Gum treatment in Visakhapatnam for bleeding gums, bad breath, tartar, receding gums, loose teeth, deep cleaning, and periodontal care.",
     "image": "/assets/images/treatments/general-dentistry.jpg",
-    "before": "/assets/images/results/Gum Treatment_before.png",
-    "after": "/assets/images/results/Gum Treatment_after.png",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Gum%20Treatment_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Gum%20Treatment_after.webp",
     "headline": "Stop bleeding gums early and protect the foundation of your teeth.",
     "intro": "Gum treatment manages gingivitis and periodontal disease by removing plaque and tartar, reducing inflammation, and controlling infection around tooth-supporting tissues. Healthy gums are essential for keeping teeth stable long term.",
     "trust": [
@@ -2124,8 +2124,8 @@ const treatmentPages = [
     "metaTitle": "Pediatric Dentists in Visakhapatnam | Manohar Dental Clinic",
     "metaDescription": "Child-friendly pediatric dentistry in Visakhapatnam for cavities, preventive care, sealants, habit guidance, and comfortable dental visits.",
     "image": "/assets/images/treatments/pediatric-dentistry.jpg",
-    "before": "/assets/images/results/Pediatric Dentistry_before.png",
-    "after": "/assets/images/results/Pediatric Dentistry_after.png",
+    "before": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Pediatric%20Dentistry_before.webp",
+    "after": "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/results/Pediatric%20Dentistry_after.webp",
     "headline": "Gentle dental visits that help children feel safe, healthy, and confident.",
     "intro": "Pediatric dentistry protects milk teeth and developing permanent teeth through prevention, early diagnosis, cavity care, sealants, habit guidance, and child-friendly communication. Positive early visits can reduce dental fear and build healthy routines for life.",
     "trust": [
@@ -2652,9 +2652,9 @@ function renderPremiumTreatmentPage(page, headerTemplate, footerTemplate, depthP
         </div>
         <div class="premium-reel-grid">
           ${[
-            ['Dental implant story', '/assets/images/Implant Story-test1-thumb1.png'],
-            ['Pain-free care review', '/assets/images/Pain-Free Care-test2-thumb2.png'],
-            ['Family dental review', '/assets/images/familyreview_test4-thum4.png']
+            ['Dental implant story', 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Implant%20Story-test1-thumb1.webp'],
+            ['Pain-free care review', 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/Pain-Free%20Care-test2-thumb2.webp'],
+            ['Family dental review', 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/familyreview_test4-thum4.webp']
           ].map(([title, img]) => `
             <article class="premium-reel-card">
               <img src="${depthPrefix}${img.replace(/^\//, '')}" alt="${esc(title)}">
