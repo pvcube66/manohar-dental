@@ -1,7 +1,7 @@
 # Cloudinary Media Migration — Manohar Dental Clinic
 
 **Date:** 2026-08-10
-**Cloud name:** `dhvljfjkd`
+**Cloud name:** `ybry6kjs`
 **Cloudinary folder:** `manohar/`
 **Machine-readable mapping:** `cloudinary-mapping.json`
 **Centralized registry:** `cloudinary-assets.js`

@@ -74,31 +74,31 @@ function rewritePaths(html, depth = 0) {
 
   // 2. Map old WordPress paths to absolute paths
   // Branding
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/08\/finalnewlogo\.png/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/logo.webp');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/08\/finalnewlogo\.png/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/branding/logo.webp');
   rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/logo@2xx\.png/gi, '/assets/images/branding/logo@2xx.png');
   rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/cropped-cropped-dsf-2-32x32\.png/gi, '/favicon.ico');
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/cropped-cropped-dsf-2-192x192\.png/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/favicon-192x192.png');
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/cropped-cropped-dsf-2-180x180\.png/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/apple-touch-icon.webp');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/cropped-cropped-dsf-2-192x192\.png/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/branding/favicon-192x192.png');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/cropped-cropped-dsf-2-180x180\.png/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/branding/apple-touch-icon.webp');
   
   // Doctors
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/sri3-modified-1\.png/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/doctors/srinivas-manohar.webp');
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/sri-modified\.png/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/doctors/sirisha.webp');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/sri3-modified-1\.png/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/doctors/srinivas-manohar.webp');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/sri-modified\.png/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/doctors/sirisha.webp');
   
   // Clinic
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/08\/IMG_1577-min-scaled-1\.jpg/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/08\/IMG_1577-min-scaled-1\.jpg/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg');
   rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/08\/IMG_1577-min-scaled-1-980x1470\.jpg/gi, '/assets/images/clinic/op-area-mobile.jpg');
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/08\/IMG_1623-min-scaled-1\.jpg/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/08\/IMG_1623-min-scaled-1\.jpg/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg');
   
   // Treatments
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/07\/smile-designing\.jpg/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/Veneers%20Blog%20Image.webp');
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/smiling-dentist-explaining-tooth-implantation\.jpg/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/implantsBlog.webp');
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/best-family-dentist-near-you-in-danvers\.jpg/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/07\/smile-designing\.jpg/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/Veneers%20Blog%20Image.webp');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/smiling-dentist-explaining-tooth-implantation\.jpg/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/implantsBlog.webp');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/best-family-dentist-near-you-in-danvers\.jpg/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp');
   
   // Testimonials
   rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/close-up-happy-client-dental-clinic\.jpg/gi, '/assets/images/testimonials/happy-client.jpg');
   
   // Gallery
-  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/dentist-3\.jpg/gi, 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/gallery/dentist-3.jpg');
+  rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/dentist-3\.jpg/gi, 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/gallery/dentist-3.jpg');
   rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/dentist-4\.jpg/gi, '/assets/images/gallery/dentist-4.jpg');
   rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/360_F_409308152_4xrTMRNwr4kw36zahElgkosR8bauHawB\.jpg/gi, '/assets/images/gallery/360_F_409308152_4xrTMRNwr4kw36zahElgkosR8bauHawB.jpg');
   rewritten = rewritten.replace(/\/wp-content\/uploads\/2023\/06\/wepik-export-20230605084051oobB\.png/gi, '/assets/images/gallery/wepik-export-20230605084051oobB.png');
@@ -975,21 +975,21 @@ function buildSupportPages() {
 
             <div class="gallery-grid">
               <div class="gallery-item" data-category="clinic">
-                <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg" alt="Clinic OP Area">
+                <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg" alt="Clinic OP Area">
                 <div class="gallery-item-hover">
                   <h4>OP Consultation Chamber</h4>
                   <p>Clean, open consultation rooms</p>
                 </div>
               </div>
               <div class="gallery-item" data-category="clinic">
-                <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg" alt="Dental Treatment Chair">
+                <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg" alt="Dental Treatment Chair">
                 <div class="gallery-item-hover">
                   <h4>Advanced Patient Chair</h4>
                   <p>Fully adjustable ergonomic medical setups</p>
                 </div>
               </div>
               <div class="gallery-item" data-category="technology">
-                <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/gallery/dentist-3.jpg" alt="Surgical Dental Scanner">
+                <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/gallery/dentist-3.jpg" alt="Surgical Dental Scanner">
                 <div class="gallery-item-hover">
                   <h4>Intraoral Scanner</h4>
                   <p>3D digital diagnostic systems</p>
@@ -1010,7 +1010,7 @@ function buildSupportPages() {
                 </div>
               </div>
               <div class="gallery-item" data-category="patients">
-                <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp" alt="Family Smile">
+                <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp" alt="Family Smile">
                 <div class="gallery-item-hover">
                   <h4>Family Dental Care</h4>
                   <p>Delivering happy oral smiles</p>
@@ -1156,10 +1156,10 @@ function buildSupportPages() {
                   <!-- Overlay stacked doctor avatars -->
                   <div class="doctor-avatars-row">
                     <div class="avatar-circle" title="Dr. Srinivas Manohar (MDS - Oral & Maxillofacial Surgeon)">
-                      <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/doctors/srinivas-manohar.webp" alt="Dr. Srinivas Manohar">
+                      <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/doctors/srinivas-manohar.webp" alt="Dr. Srinivas Manohar">
                     </div>
                     <div class="avatar-circle" title="Dr. Sirisha (MDS - Prosthodontist)">
-                      <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/doctors/sirisha.webp" alt="Dr. Sirisha">
+                      <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/doctors/sirisha.webp" alt="Dr. Sirisha">
                     </div>
                   </div>
 
@@ -1318,7 +1318,7 @@ function buildSupportPages() {
             <div class="grid grid-3">
               <div class="card" style="padding: 0; display: flex; flex-direction: column;">
                 <div style="height: 200px; overflow: hidden; background-color: var(--light-bg);">
-                  <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/implantsBlog.webp" style="width: 100%; height: 100%; object-fit: cover;">
+                  <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/implantsBlog.webp" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span style="font-size: 0.75rem; color: var(--secondary); font-weight: 600; text-transform: uppercase; margin-bottom: 8px;">Dental Implants</span>
@@ -1330,7 +1330,7 @@ function buildSupportPages() {
 
               <div class="card" style="padding: 0; display: flex; flex-direction: column;">
                 <div style="height: 200px; overflow: hidden; background-color: var(--light-bg);">
-                  <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/Veneers%20Blog%20Image.webp" style="width: 100%; height: 100%; object-fit: cover;">
+                  <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/Veneers%20Blog%20Image.webp" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span style="font-size: 0.75rem; color: var(--accent); font-weight: 600; text-transform: uppercase; margin-bottom: 8px;">Cosmetic Dentistry</span>
@@ -1342,7 +1342,7 @@ function buildSupportPages() {
 
               <div class="card" style="padding: 0; display: flex; flex-direction: column;">
                 <div style="height: 200px; overflow: hidden; background-color: var(--light-bg);">
-                  <img src="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp" style="width: 100%; height: 100%; object-fit: cover;">
+                  <img src="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
                 <div style="padding: 24px; display: flex; flex-direction: column; flex-grow: 1;">
                   <span style="font-size: 0.75rem; color: var(--muted); font-weight: 600; text-transform: uppercase; margin-bottom: 8px;">Oral Hygiene</span>
@@ -1364,7 +1364,7 @@ function buildSupportPages() {
       readingTime: "6 min read",
       date: "June 12, 2026",
       publishDateIso: "2026-06-12",
-      featuredImage: "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/implantsBlog.webp",
+      featuredImage: "https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/implantsBlog.webp",
       title: "Recovery Guide: What to Expect After Dental Implants Surgery | Manohar Dental",
       desc: "An expert recovery guide detailing what to expect after dental implants placement, including diet, pain control, and hygiene. Written by MDS specialists.",
       h1: "What to Expect After Dental Implants Surgery",
@@ -1484,7 +1484,7 @@ function buildSupportPages() {
       readingTime: "7 min read",
       date: "June 10, 2026",
       publishDateIso: "2026-06-10",
-      featuredImage: "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/Veneers%20Blog%20Image.webp",
+      featuredImage: "https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/Veneers%20Blog%20Image.webp",
       title: "Are Veneers Right for You? A Guide to Veneer Types | Manohar Dental Clinic",
       desc: "Compare composite veneers and porcelain E-max veneers to understand costs, lifespans, and smile aesthetics suitability. Written by MDS cosmetic specialists.",
       h1: "Are Veneers Right for You? A Guide to Veneer Types",
@@ -1646,7 +1646,7 @@ function buildSupportPages() {
       readingTime: "5 min read",
       date: "June 8, 2026",
       publishDateIso: "2026-06-08",
-      featuredImage: "https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp",
+      featuredImage: "https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/treatments/Oral%20Hygiene%20Blog%20Image.webp",
       title: "The Right Brushing Technique: Stop Enamel Decay | Manohar Dental",
       desc: "Learn the Modified Bass brushing technique to prevent enamel decay and gum recession. Read guide by Manohar Dental MDS preventive team.",
       h1: "The Right Brushing Technique: Stop Enamel Decay",
@@ -1961,8 +1961,8 @@ function buildSupportPages() {
   
   <!-- Favicons -->
   <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="icon" href="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/favicon-192x192.png" sizes="192x192">
-  <link rel="apple-touch-icon" href="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/apple-touch-icon.webp">
+  <link rel="icon" href="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/branding/favicon-192x192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/branding/apple-touch-icon.webp">
 
   <!-- Style Sheets -->
   <link rel="stylesheet" href="/assets/css/main.css">

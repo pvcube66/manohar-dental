@@ -9,7 +9,7 @@
   padding: 112px 0 104px;
   background-image:
     linear-gradient(90deg, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.82) 44%, rgba(255,255,255,0.38) 100%),
-    url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/DesktopBG.png');
+    url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/DesktopBG.png');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -24,7 +24,7 @@
   .hero-section {
     background-image:
       linear-gradient(180deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.88) 58%, rgba(255,255,255,0.72) 100%),
-      url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') !important;
+      url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') !important;
     background-position: center top;
   }
 }
@@ -290,7 +290,7 @@
 }
 
 .page-hero.blog-landing-hero {
-  background: linear-gradient(180deg, rgba(11, 31, 77, 0.8) 0%, rgba(11, 31, 77, 0.95) 100%), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/bg6.png') no-repeat center center / cover !important;
+  background: linear-gradient(180deg, rgba(11, 31, 77, 0.8) 0%, rgba(11, 31, 77, 0.95) 100%), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/bg6.png') no-repeat center center / cover !important;
 }
 
 .page-hero h1 {
@@ -2997,7 +2997,7 @@
   padding: clamp(28px, 4vw, 46px);
   background:
     linear-gradient(135deg, rgba(11,31,77,0.92), rgba(27,168,232,0.84)),
-    url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg');
+    url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg');
   background-size: cover;
   background-position: center;
   color: #fff;
@@ -4443,7 +4443,7 @@
 .premium-benefits-section {
   background:
     linear-gradient(135deg, rgba(11,31,77,0.96), rgba(11,31,77,0.9)),
-    url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg');
+    url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg');
   background-size: cover;
   background-position: center;
 }
@@ -4973,7 +4973,7 @@
 /* 1. Hero Redesign — Simplilearn-style 48/52 balanced layout */
 .hero-section {
   padding: 190px 0 100px;
-  background: url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/DesktopBG.png') center / cover no-repeat;
+  background: url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/DesktopBG.png') center / cover no-repeat;
   overflow: hidden;
 }
 .hero-section .container {
@@ -6853,7 +6853,7 @@ select.form-control-premium {
   background-color: #0b1f4d;
   background-image:
     linear-gradient(rgba(11, 31, 77, 0.48), rgba(11, 31, 77, 0.58)),
-    url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/bg3.png') !important;
+    url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/bg3.png') !important;
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
@@ -8107,7 +8107,7 @@ select.form-control-premium {
 /* 8. Priority Booking Background Overlay */
 .appointment-journey-section {
   background: linear-gradient(135deg, rgba(247, 250, 252, 0.9) 0%, rgba(247, 250, 252, 0.95) 100%), 
-              url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/FooterBg.png') no-repeat center center / cover !important;
+              url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/FooterBg.png') no-repeat center center / cover !important;
 }
 
 /* 9. Your Smile Journey Section Styles */
@@ -8545,7 +8545,7 @@ select.form-control-premium {
     padding-bottom: 48px !important;
     margin-top: 0 !important;
     min-height: auto !important;
-    background: url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') center top / cover no-repeat !important;
+    background: url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') center top / cover no-repeat !important;
   }
   .hero-section .container {
     padding-left: 20px !important;
@@ -9783,16 +9783,16 @@ select.form-control-premium {
 
 /* Keep the premium hero treatment above later legacy background declarations. */
 .hero-section {
-  background: url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/DesktopBG.png') center / cover no-repeat !important;
+  background: url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/DesktopBG.png') center / cover no-repeat !important;
 }
 
 @media (max-width: 767px) {
-  .hero-section { background: url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') center top / cover no-repeat !important; }
+  .hero-section { background: url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') center top / cover no-repeat !important; }
 }
 
 @media (max-width: 768px) {
   .hero-section {
-    background-image: url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') !important;
+    background-image: url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/MobileBG.png') !important;
     background-size: 100% 100% !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
@@ -9808,7 +9808,7 @@ select.form-control-premium {
 .page-hero.about-hero {
   margin-top: 0; /* Shift below fixed header on desktop */
   background-color: #0b1f4d !important;
-  background-image: linear-gradient(90deg, #0b1f4d 35%, rgba(11, 31, 77, 0.85) 65%, rgba(11, 31, 77, 0.2) 100%), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/abtSectionHeader_desktop.png') !important;
+  background-image: linear-gradient(90deg, #0b1f4d 35%, rgba(11, 31, 77, 0.85) 65%, rgba(11, 31, 77, 0.2) 100%), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/abtSectionHeader_desktop.png') !important;
   background-size: cover !important;
   background-position: right top !important;
   background-repeat: no-repeat !important;
@@ -9907,7 +9907,7 @@ select.form-control-premium {
     text-align: center !important;
     padding: 80px 0;
     min-height: auto;
-    background-image: linear-gradient(180deg, rgba(11, 31, 77, 0.9) 0%, rgba(11, 31, 77, 0.8) 100%), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/abtSectionHeader_mobile.png') !important;
+    background-image: linear-gradient(180deg, rgba(11, 31, 77, 0.9) 0%, rgba(11, 31, 77, 0.8) 100%), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/abtSectionHeader_mobile.png') !important;
     background-size: cover !important;
     background-position: center top !important;
   }
@@ -10312,7 +10312,7 @@ select.form-control-premium {
 .abt-final-cta-card {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, rgba(11, 31, 77, 0.85) 0%, rgba(11, 31, 77, 0.95) 100%), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/bg6.png') no-repeat center center / cover !important;
+  background: linear-gradient(180deg, rgba(11, 31, 77, 0.85) 0%, rgba(11, 31, 77, 0.95) 100%), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/bg6.png') no-repeat center center / cover !important;
   border-radius: 24px;
   padding: 60px 40px;
   text-align: center;
@@ -12209,7 +12209,7 @@ select.form-control-premium {
   isolation: isolate;
   background:
     linear-gradient(100deg, rgba(5, 20, 51, 0.97), rgba(11, 31, 77, 0.9)),
-    url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/bg6.png') center / cover no-repeat;
+    url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/bg6.png') center / cover no-repeat;
 }
 
 .contact-page .contact-premium-section ~ .section-padding.reveal {
@@ -13129,7 +13129,7 @@ select.form-control-premium {
     }
     
     .contact-page .page-hero {
-      background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/ContactsectionHeaderBG.png') no-repeat center center;
+      background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/ContactsectionHeaderBG.png') no-repeat center center;
       background-size: cover;
       padding: clamp(140px, 12vw, 180px) 0 clamp(80px, 8vw, 110px);
       text-align: center;
@@ -13756,7 +13756,7 @@ select.form-control-premium {
     /* Responsive Media Queries */
     @media (max-width: 968px) {
       .contact-page .page-hero {
-        background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/ContactsectionHeaderBG_mobile.png') no-repeat center center;
+        background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/ContactsectionHeaderBG_mobile.png') no-repeat center center;
         background-size: cover;
       }
       
@@ -13813,13 +13813,13 @@ select.form-control-premium {
    REDESIGNED DOCTOR PAGES STYLES
    ========================================================================== */
 .doctor-page .page-hero {
-  background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/DoctorPageHeaderBG_dektop.png') no-repeat center center;
+  background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/DoctorPageHeaderBG_dektop.png') no-repeat center center;
   background-size: cover;
 }
 
 @media (max-width: 968px) {
   .doctor-page .page-hero {
-    background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/DoctorPageHeaderBG_mobile.png') no-repeat center center;
+    background: linear-gradient(rgba(11, 31, 77, 0.75), rgba(11, 31, 77, 0.75)), url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/DoctorPageHeaderBG_mobile.png') no-repeat center center;
     background-size: cover;
   }
 }
@@ -13829,14 +13829,14 @@ select.form-control-premium {
    ========================================================================== */
 .results-page .page-hero,
 .results-page .results-hero {
-  background: url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/ResultsHero_Desktop.png') no-repeat center center !important;
+  background: url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/ResultsHero_Desktop.png') no-repeat center center !important;
   background-size: 100% 100% !important;
 }
 
 @media (max-width: 968px) {
   .results-page .page-hero,
   .results-page .results-hero {
-    background: url('https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/ResultsHero_mobile.png') no-repeat center center !important;
+    background: url('https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/ResultsHero_mobile.png') no-repeat center center !important;
     background-size: 100% 100% !important;
   }
 }

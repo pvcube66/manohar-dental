@@ -37,7 +37,7 @@ const hero = `  <!-- ===========================
         </div>
         <div class="hero-right hero-video-panel">
           <div class="hero-video-card" data-video-card>
-            <video class="hero-video" src="assets/videos/video-placeholder.mp4" poster="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg" preload="metadata" playsinline></video>
+            <video class="hero-video" src="assets/videos/video-placeholder.mp4" poster="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg" preload="metadata" playsinline></video>
             <button class="video-play-button hero-video-play" type="button" aria-label="Play clinic tour" data-play-video><span></span></button>
             <div class="hero-video-caption"><div><span class="video-kicker">Clinic Tour</span><h3>Modern dental care, calmly explained</h3></div><span class="video-duration">0:39</span></div>
           </div>
@@ -51,8 +51,8 @@ const treatmentCards = [
   ['dental_implant_testimonial.mp4', 'assets/images/treatments/implants.jpg', 'Teeth Replacement', 'Dental Implants', 'Permanent, natural-looking replacements planned with digital scans and specialist prosthodontic care.', 'dental-implants'],
   ['root_canal_testimonial.mp4', 'assets/images/gallery/box-1.jpg', 'Endodontics', 'Root Canal Treatment', 'Comfort-first tooth-saving care using precise cleaning, shaping, sealing, and long-lasting restorations.', 'root-canal-treatment'],
   ['clinic_tour_testimonial.mp4', 'assets/images/treatments/smile-makeover.jpg', 'Cosmetic Dentistry', 'Smile Makeover', 'Balanced smile design with whitening, veneers, bonding, crowns, and gum contouring where needed.', 'smile-makeover'],
-  ['general_dental_review.mp4', 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg', 'Orthodontics', 'Clear Aligners', 'Discreet removable aligners for crowding, spacing, and bite improvements with predictable planning.', 'clear-aligners'],
-  ['video-placeholder.mp4', 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg', 'Oral Surgery', 'Wisdom Tooth Removal', 'Gentle assessment and removal of painful or impacted third molars with clear aftercare guidance.', 'wisdom-tooth-removal'],
+  ['general_dental_review.mp4', 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg', 'Orthodontics', 'Clear Aligners', 'Discreet removable aligners for crowding, spacing, and bite improvements with predictable planning.', 'clear-aligners'],
+  ['video-placeholder.mp4', 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg', 'Oral Surgery', 'Wisdom Tooth Removal', 'Gentle assessment and removal of painful or impacted third molars with clear aftercare guidance.', 'wisdom-tooth-removal'],
   ['clinic_tour_testimonial.mp4', 'assets/images/treatments/general-dentistry.jpg', 'Alignment', 'Braces Treatment', 'Metal, ceramic, and corrective orthodontic options for children, teens, and adults.', 'braces']
 ];
 
@@ -96,8 +96,8 @@ const beforeAfterVideos = `  <!-- ===========================
       <div class="reels-row">
         ${[
           ['dental_implant_testimonial.mp4', 'assets/images/testimonials/happy-client.jpg', 'Implant Story', 'Dental Implants'],
-          ['root_canal_testimonial.mp4', 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg', 'Pain-Free Care', 'Root Canal'],
-          ['clinic_tour_testimonial.mp4', 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg', 'Clinic Experience', 'Comfort & Care'],
+          ['root_canal_testimonial.mp4', 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg', 'Pain-Free Care', 'Root Canal'],
+          ['clinic_tour_testimonial.mp4', 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg', 'Clinic Experience', 'Comfort & Care'],
           ['general_dental_review.mp4', 'assets/images/treatments/general-dentistry.jpg', 'Family Review', 'General Dentistry']
         ].map(([video, poster, title, sub]) => `<article class="reel-card"><video src="assets/videos/${video}" poster="${poster}" preload="metadata" playsinline></video><button class="video-play-button" type="button" data-play-video aria-label="Play ${esc(title)} testimonial"><span></span></button><div class="reel-label"><strong>${title}</strong><span>${sub}</span></div></article>`).join('\n        ')}
       </div>
@@ -247,11 +247,11 @@ const treatmentData = JSON.parse(read('data/treatments.json'));
 const fallbackImages = {
   'dental-implants': 'assets/images/treatments/implants.jpg',
   'root-canal-treatment': 'assets/images/gallery/box-1.jpg',
-  'clear-aligners': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg',
+  'clear-aligners': 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg',
   braces: 'assets/images/treatments/general-dentistry.jpg',
   'smile-makeover': 'assets/images/treatments/smile-makeover.jpg',
   'teeth-whitening': 'assets/images/treatments/smile-makeover.jpg',
-  'wisdom-tooth-removal': 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg',
+  'wisdom-tooth-removal': 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/chair.jpg',
   'gum-treatment': 'assets/images/treatments/general-dentistry.jpg',
   dentures: 'assets/images/treatments/implants.jpg',
   'pediatric-dentistry': 'assets/images/gallery/dentist-4.jpg'
@@ -275,14 +275,14 @@ const rel = (html, depth) => {
 };
 function makeTreatmentPage(t) {
   const d = { ...baseDetails, ...(details[t.slug] || {}) };
-  const img = fallbackImages[t.slug] || 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg';
+  const img = fallbackImages[t.slug] || 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg';
   const label = t.title.replace(/ Treatment$/i, '');
   const html = `<!DOCTYPE html>
 <html lang="en-US">
 <head>
   <meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${esc(t.meta_title || t.title)}</title><meta name="description" content="${esc(t.meta_description || t.description)}"><link rel="canonical" href="https://manohardentalvisakhapatnam.com/treatments/${t.slug}/">
-  <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/favicon-192x192.png" sizes="192x192"><link rel="apple-touch-icon" href="https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/branding/apple-touch-icon.webp">
+  <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/branding/favicon-192x192.png" sizes="192x192"><link rel="apple-touch-icon" href="https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/branding/apple-touch-icon.webp">
   <link rel="stylesheet" href="/assets/css/main.css"><link rel="stylesheet" href="/assets/css/pages.css">
 </head>
 <body>
@@ -307,7 +307,7 @@ for (const t of treatmentData) {
   fs.writeFileSync(path.join(dir, 'index.html'), makeTreatmentPage(t));
 }
 const indexCards = treatmentData.map((t) => {
-  const img = fallbackImages[t.slug] || 'https://res.cloudinary.com/dhvljfjkd/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg';
+  const img = fallbackImages[t.slug] || 'https://res.cloudinary.com/ybry6kjs/image/upload/f_auto,q_auto/manohar/images/clinic/op-area.jpg';
   return `<article class="signature-card"><div class="signature-video"><img src="../${img}" alt="${esc(t.title)}" style="width:100%;height:100%;object-fit:cover;"><small>${esc(t.title.replace(/ Treatment$/i, ''))}</small></div><div class="signature-content"><h3>${esc(t.title)}</h3><p>${esc(t.description).slice(0, 165)}...</p><a href="${t.slug}/index.html">View details &rarr;</a></div></article>`;
 }).join('\n');
 const treatmentsIndex = `<!DOCTYPE html><html lang="en-US"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Dental Treatments in Visakhapatnam | Manohar Dental Clinic</title><meta name="description" content="Explore dental implants, root canal treatment, clear aligners, braces, smile makeover, gum care, dentures, pediatric dentistry and more."><link rel="stylesheet" href="../assets/css/main.css"><link rel="stylesheet" href="../assets/css/pages.css"><link rel="icon" href="../favicon.ico"></head><body><div class="scroll-progress"></div>${rel(header, 1)}<section class="page-hero"><div class="container"><h1>Dental Treatments</h1><div class="breadcrumbs"><a href="../index.html">Home</a> / <span>Treatments</span></div></div></section><section class="section-padding" style="background:#f8fafc;"><div class="container"><div class="section-heading clean-heading"><p>Complete Care</p><h2>Treatment Options</h2><span>Explore detailed treatment pages and choose the right consultation for your smile.</span></div><div class="treatment-index-grid">${indexCards}</div></div></section>${rel(footer, 1)}<script src="../assets/js/main.js"></script><script src="../assets/js/navigation.js"></script><script src="../assets/js/animations.js"></script><script src="../assets/js/forms.js"></script><script src="../assets/js/utilities.js"></script></body></html>`;
